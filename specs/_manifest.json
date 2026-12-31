@@ -1,0 +1,14 @@
+{
+  "repository": "BingAds/BingAds-Python-SDK",
+  "commit": "c465f551530a93601307de7ee196b6befe813d08",
+  "apis": 6,
+  "models": 1502,
+  "modelCounts": {
+    "adinsight": 211,
+    "billing": 63,
+    "bulk": 36,
+    "campaign": 887,
+    "customer": 121,
+    "reporting": 184
+  }
+}
